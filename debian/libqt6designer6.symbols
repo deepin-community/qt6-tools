@@ -1873,7 +1873,7 @@ libQt6Designer.so.6 libqt6designer6 #MINVER#
  _ZN19QDesignerDockWidgetD1Ev@Qt_6 6.12.0
  _ZN19QDesignerDockWidgetD2Ev@Qt_6 6.12.0
  _ZN19QFormBuilderStrings13iconAttributeE@Qt_6 6.12.0
- _ZN19QFormBuilderStrings13textAttributeE@Qt_6 6.12.0
+ (optional)_ZN19QFormBuilderStrings13textAttributeE@Qt_6 6.12.0
  _ZN19QFormBuilderStrings14flagsAttributeE@Qt_6 6.12.0
  _ZN19QFormBuilderStrings8instanceEv@Qt_6 6.12.0
  _ZN19QFormBuilderStringsC1Ev@Qt_6 6.12.0
@@ -3395,7 +3395,7 @@ libQt6Designer.so.6 libqt6designer6 #MINVER#
  _ZTIN18qdesigner_internal25ChangeTreeContentsCommandE@Qt_6 6.12.0
  _ZTIN18qdesigner_internal26ChangeTableContentsCommandE@Qt_6 6.12.0
  _ZTIN18qdesigner_internal26PreviewConfigurationWidgetE@Qt_6 6.12.0
- _ZTIN18qdesigner_internal26QDesignerFormEditorCommandE@Qt_6 6.12.0
+ (optional)_ZTIN18qdesigner_internal26QDesignerFormEditorCommandE@Qt_6 6.12.0
  _ZTIN18qdesigner_internal26QDesignerFormWindowCommandE@Qt_6 6.12.0
  _ZTIN18qdesigner_internal26QDesignerFormWindowManagerE@Qt_6 6.12.0
  _ZTIN18qdesigner_internal28PromoteToCustomWidgetCommandE@Qt_6 6.12.0
@@ -3710,7 +3710,7 @@ libQt6Designer.so.6 libqt6designer6 #MINVER#
  _ZTVN18qdesigner_internal25ChangeTreeContentsCommandE@Qt_6 6.12.0
  _ZTVN18qdesigner_internal26ChangeTableContentsCommandE@Qt_6 6.12.0
  _ZTVN18qdesigner_internal26PreviewConfigurationWidgetE@Qt_6 6.12.0
- _ZTVN18qdesigner_internal26QDesignerFormEditorCommandE@Qt_6 6.12.0
+ (optional)_ZTVN18qdesigner_internal26QDesignerFormEditorCommandE@Qt_6 6.12.0
  _ZTVN18qdesigner_internal26QDesignerFormWindowCommandE@Qt_6 6.12.0
  _ZTVN18qdesigner_internal26QDesignerFormWindowManagerE@Qt_6 6.12.0
  _ZTVN18qdesigner_internal28PromoteToCustomWidgetCommandE@Qt_6 6.12.0
@@ -3723,7 +3723,7 @@ libQt6Designer.so.6 libqt6designer6 #MINVER#
  _ZTVN18qdesigner_internal6LayoutE@Qt_6 6.12.0
  _ZTVN18qdesigner_internal8ZoomMenuE@Qt_6 6.12.0
  _ZTVN18qdesigner_internal8ZoomViewE@Qt_6 6.12.0
- _ZTVN18qdesigner_internal9CECommandE@Qt_6 6.12.0
+ (optional)_ZTVN18qdesigner_internal9CECommandE@Qt_6 6.12.0
  _ZTVN18qdesigner_internal9DialogGuiE@Qt_6 6.12.0
  _ZTVN18qdesigner_internal9GridPanelE@Qt_6 6.12.0
  _ZTVN18qdesigner_internal9MorphMenuE@Qt_6 6.12.0
