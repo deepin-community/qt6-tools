@@ -1,3 +1,9 @@
+qt6-tools (6.12.0+dfsg-0deepin3) unstable; urgency=medium
+
+  * Mark every QFormBuilderStrings attribute constant optional
+
+ -- lichenggang <lichenggang@uniontech.com>  Wed, 09 Dec 2026 00:20:10 +0800
+
 qt6-tools (6.12.0+dfsg-0deepin2) unstable; urgency=medium
 
   * Drop the self-referential qdoc build-dependencies
