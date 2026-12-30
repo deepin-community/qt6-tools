@@ -1,0 +1,3 @@
+# Not shipped in Debian packaging (matches previous uploads):
+usr/lib/*/qt6/plugins/help/libhelpplugin.so
+usr/lib/*/cmake/Qt6Help/Qt6QHelpEnginePlugin*.cmake

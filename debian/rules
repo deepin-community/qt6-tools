@@ -9,10 +9,17 @@ export LLVM_INSTALL_DIR := $(shell llvm-config --prefix)
 	dh $@ --with pkgkde_symbolshelper --buildsystem=cmake+ninja
 
 override_dh_auto_configure:
+	# Link executables without LTO. With optimize=+lto the link step recompiles
+	# the LTO IR using the link flags, where Qt's CMAKE_POSITION_INDEPENDENT_CODE
+	# adds -fPIE after the -fPIC coming from Qt6::Core. The resulting -fPIE code
+	# uses direct extern access for QCoreApplication::self and creates a COPY
+	# relocation, while libQt6Core binds that symbol locally; the copy stays
+	# NULL and designer/assistant/linguist/qdbusviewer crash on startup.
 	dh_auto_configure -- \
 		--log-level=STATUS \
 		-DCMAKE_LIBRARY_PATH=$(DEB_HOST_MULTIARCH) \
-		-DCMAKE_SKIP_INSTALL_RPATH=ON
+		-DCMAKE_SKIP_INSTALL_RPATH=ON \
+		-DCMAKE_EXE_LINKER_FLAGS=-fno-lto
 
 override_dh_shlibdeps:
 	dh_shlibdeps --dpkg-shlibdeps-params=--ignore-missing-info

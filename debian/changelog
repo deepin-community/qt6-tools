@@ -1,3 +1,17 @@
+qt6-tools (6.8.0-0deepin5) unstable; urgency=medium
+
+  * Fix startup segfault of designer-qt6/assistant-qt6/linguist-qt6/
+    qdbusviewer: link executables without LTO (-fno-lto). LTO recompiled
+    them at link time with -fPIE (from CMAKE_POSITION_INDEPENDENT_CODE),
+    overriding Qt6::Core's -fPIC, so references to QCoreApplication::self
+    became direct accesses with a COPY relocation while libQt6Core binds
+    the symbol locally; the copy stayed NULL and qGuiApp dereferenced
+    NULL during platform screen setup.
+  * Add debian/not-installed for the Qt6Help plugin files that are built
+    but not shipped by any binary package.
+
+ -- zhanghongyuan <zhanghongyuan@uniontech.com>  Wed, 30 Dec 2026 14:00:00 +0800
+
 qt6-tools (6.8.0-0deepin4) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
